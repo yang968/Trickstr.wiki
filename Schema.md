@@ -25,7 +25,7 @@
 | updated_at	  | datetime	    | not null |
 - index on user_id
 
-## PostsMedia
+## PostMedia
 | column name   | data type     | details|
 | ------------- |:-------------:| -----:|
 | id            | integer       | not null, primary key |
