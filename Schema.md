@@ -20,7 +20,7 @@
 | user_id       | integer       | not null, indexed, foreign key |
 | post_type     | string        | not null  |
 | title         | string        |   |
-| description   | string        |   |
+| description   | text        |   |
 | created_at	  | datetime	    | not null |
 | updated_at	  | datetime	    | not null |
 - index on user_id
@@ -31,7 +31,7 @@
 | id            | integer       | not null, primary key |
 | post_id       | integer       | not null, indexed, foreign key  |
 | url           | string        | not null  |
-| category      | string        | not null  |
+| type      | string        | not null  |
 | created_at	  | datetime	    | not null |
 | updated_at	  | datetime	    | not null |
 - index on post_id
@@ -59,3 +59,30 @@
 - index on user_id
 - index on post_id
 - index on [user_id, post_id], unique
+
+## Reblogs
+| column name   | data type     | details |
+| ------------- |:-------------:| -----:  |
+| id            | integer       | not null, primary key |
+| user_id       | integer       | not null, indexed, foreign key |
+| post_id       | integer       | not null, indexed, foreign key |
+| description   | text        |   |
+| created_at	  | datetime	    | not null |
+| updated_at	  | datetime	    | not null |
+
+## Tags
+| column name   | data type     | details |
+| ------------- |:-------------:| -----:  |
+| id            | integer       | not null, primary key |
+| name      | string       | not null, indexed |
+| created_at	  | datetime	    | not null |
+| updated_at	  | datetime	    | not null |
+
+## Taggings
+| column name   | data type     | details |
+| ------------- |:-------------:| -----:  |
+| id            | integer       | not null, primary key |
+| tag_id       | integer       | not null, indexed, foreign key |
+| post_id       | integer       | not null, indexed, foreign key |
+| created_at	  | datetime	    | not null |
+| updated_at	  | datetime	    | not null |
