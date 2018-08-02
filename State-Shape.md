@@ -7,12 +7,14 @@
         username: "JonSnow",
         title: "King of the North",
         description: "I know everything",
+        post_ids: [3,124,5],
       },
       2: {
         id: 2,
         username: "MichaelScarn",
         title: "Let's all do the scarn!",
         description: "Blog level midnight",
+        post_ids: [15, 684],
       }
     },
     posts: {
@@ -22,6 +24,8 @@
         type: text,
         title: "Let's get schwifty!",
         description: "Wubba Lubba Dub Dub",
+        reblog_ids: [123,3534],
+        tag_ids: [3,124,5],
       },
       2: {
         id: 2,
@@ -29,6 +33,8 @@
         type: photo,
         title: "That time at the office",
         description: "When Kevin dropped his chili",
+        reblog_ids: [4,34],
+        tag_ids: [1,2],
       },
       3: {
         id: 3,
@@ -36,6 +42,8 @@
         type: link,
         title: "Rickmancing the infinity stones",
         description: "Don't tell Thanos",
+        reblog_ids: [],
+        tag_ids: [],
       },
       4: {
         id: 4,
@@ -43,6 +51,8 @@
         type: quote,
         title: "Dwight Schrute",
         description: "Identity theft is a serious crime, Jim!",
+        reblog_ids: [101, 29],
+        tag_ids: [134, 8],
       }
     },
     postMedia: {
@@ -94,22 +104,26 @@
         userId: 1,
         postId: 3,
         description: "This was my idea",
+        tag_ids: [134, 8],
       },
       2: {
         id: 1,
         userId: 3,
         postId: 3,
         description: "Nothing is original in the interwebs",
+        tag_ids: [112, 18],
       },
     },
     Tags: {
       1: {
         id: 1,
         name: "lol",
+        post_ids: [12321,1232],
       },
       2: {
         id: 2,
         name: "wtf",
+        post_ids: [1221,1232],
       },
     },
     Taggings: {
