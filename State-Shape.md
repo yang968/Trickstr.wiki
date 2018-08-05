@@ -71,43 +71,36 @@
     },
     Follows: {
       1: {
-        id: 1,
         userId: 1,
         followerId: 2,
       },
       2: {
-        id: 2,
         userId: 2,
         followerId: 1,
       },
       3: {
-        id: 3,
         userId: 1,
         followerId: 3,
       },
     },
     Likes: {
       1: {
-        id: 1,
         userId: 1,
         postId: 2,
       },
       2: {
-        id: 1,
         userId: 2,
         postId: 3,
       },
     },
     Reblogs: {
       1: {
-        id: 1,
         userId: 1,
         postId: 3,
         description: "This was my idea",
         tag_ids: [134, 8],
       },
       2: {
-        id: 1,
         userId: 3,
         postId: 3,
         description: "Nothing is original in the interwebs",
@@ -128,12 +121,10 @@
     },
     Taggings: {
       1: {
-        id: 1,
         tagId: 1,
         postId: 2,
       },
       2: {
-        id: 4,
         tagId: 2,
         postId: 3,
       },
@@ -142,9 +133,6 @@
   session: {
     currentUser: {
       userId: 1,
-      username: Jon Snow,
-      title: King of the North,
-      description: I know everything,
     }
   },
   ui: {
