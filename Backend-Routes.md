@@ -21,11 +21,11 @@
 * POST /api/posts/:post_id/likes - like post
 * DELETE /api/posts/:post_id/likes - unlike post
 
-### 'follows'
+### `follows`
 * POST /api/users/:user_id/follows - follow a user
 * DELETE /api/users/:user_id/follows - unfollow post
 
-### 'reblog'
+### `reblog`
 * POST /api/reblogs - creates a reblog
 * PATCH /api/reblogs/:id - edit a post
 * DELETE /api/reblogs/:id - remove a post
