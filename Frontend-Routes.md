@@ -10,7 +10,7 @@ Components rendered under the `NavBar` (defined in `App`):
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `feed`
+* `/posts`
   * `PostIndex`
     * `PostIndexItem`
 * `/users/:userId`
