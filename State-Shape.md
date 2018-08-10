@@ -21,53 +21,43 @@
       1: {
         id: 1,
         userId: 1,
-        type: text,
+        post_type: text,
         title: "Let's get schwifty!",
         description: "Wubba Lubba Dub Dub",
         reblogIds: [123,3534],
         tagIds: [3,124,5],
+        attachments: []
       },
       2: {
         id: 2,
         userId: 2,
-        type: photo,
+        post_type: photo,
         title: "That time at the office",
         description: "When Kevin dropped his chili",
         reblogIds: [4,34],
         tagIds: [1,2],
+        attachments: ["https://youtu.be/MP6FWizMJDQ"]
       },
       3: {
         id: 3,
         userId: 3,
-        type: link,
+        post_type: link,
         title: "Rickmancing the infinity stones",
         description: "Don't tell Thanos",
         reblogIds: [],
         tagIds: [],
+        attachments: ["https://youtu.be/nyVOi3X53bk"]
       },
       4: {
         id: 4,
         userId: 4,
-        type: quote,
-        title: "Dwight Schrute",
-        description: "Identity theft is a serious crime, Jim!",
+        post_type: quote,
+        title: "Identity theft is a serious crime, Jim!",
+        description: "Dwight Schrute",
         reblogIds: [101, 29],
         tagIds: [134, 8],
+        attachments: []
       }
-    },
-    postMedia: {
-      1: {
-        id: 1,
-        postId: 2,
-        url: "https://youtu.be/MP6FWizMJDQ",
-        type: photo,
-      },
-      2: {
-        id: 2,
-        postId: 3,
-        url: "https://youtu.be/nyVOi3X53bk",
-        type: link,
-      },
     },
     Follows: {
       1: {
@@ -144,11 +134,6 @@
     },
     loading: true/false,
   },
-  errors: {
-    1: {
-      title: "Invalid Password",
-      message: "Please try again :(",
-    }
-  }
+  errors: ["Invalid Password"]
 }
 ```
