@@ -5,20 +5,18 @@
 
 Components rendered under the `NavBar` (defined in `App`):
 * `/`
-  * `Splash`
+  * `Splash & Signup`
+    * `SessionForm`
 * `/login`
-  * `SessionForm`
-* `/signup`
   * `SessionForm`
 * `/posts`
   * `PostIndex`
+    * `PostForm`
     * `PostIndexItem`
 * `/users/:userId`
   * `ProfileComponent`
   * `PostIndex`
     * `PostIndexItem`
-* `/posts/new`
-  * `PostForm`
 * `/posts/:postId`
   * `PostShow`
 * `/posts/:postId/edit`
