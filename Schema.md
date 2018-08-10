@@ -17,25 +17,14 @@
 ## `Posts`
 | column name   | data type     | details                        |
 | ------------- |:-------------:| ------------------------------:|
-| `id`            | integer       | not null, primary key          |
-| `user_id`       | integer       | not null, indexed, foreign key |
-| `post_type`     | string        | not null                       |
-| `title`         | string        |                                |
-| `description`   | text          |                                |
+| `id`          | integer       | not null, primary key          |
+| `user_id`     | integer       | not null, indexed, foreign key |
+| `post_type`   | string        | not null                       |
+| `title`       | string        |                                |
+| `description` | text          |                                |
 | `created_at`	| datetime	| not null                       |
 | `updated_at`	| datetime	| not null                       |
 - index on `user_id`
-
-## `PostMedia`
-| column name | data type | details                        |
-| ----------- |:---------:| ------------------------------:|
-| `id`          | integer   | not null, primary key          |
-| `post_id`     | integer   | not null, indexed, foreign key |
-| `url`         | string    | not null                       |
-| `type`        | string    | not null                       |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
-- index on `post_id`
 
 ## `Follows`
 | column name | data type | details                        |
