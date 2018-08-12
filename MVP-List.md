@@ -17,10 +17,10 @@ Trickstr, a Tumblr clone, is a blogging social media website that allows users t
 * Posts display a heart count that is summed with like's and reblog's count.
 * Users can follow a user and see their posts
 
-### 5. Reblog (8/13/2018, 1 day)
+### 5. Reblog (8/13/2018, 2 day)
 * Users can reblog a different user's post
 
-### 6. User show page (blog) (8/14/2018, 1 day)
+### 6. User show page (blog) (8/14/2018, 2 day)
 * Users can see their own or other's blog page where it only shows a user's posts and reblogs
 
 ### 7. Production README (8/15/2018, 0.5 days)
