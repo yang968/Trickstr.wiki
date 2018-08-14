@@ -8,6 +8,7 @@
         title: "King of the North",
         description: "I know everything",
         postIds: [3,124,5],
+        likes: [2,4,15]
       },
       2: {
         id: 2,
@@ -15,6 +16,7 @@
         title: "Let's all do the scarn!",
         description: "Blog level midnight",
         postIds: [15, 684],
+        likes: [3,5,16]
       }
     },
     posts: {
@@ -26,7 +28,8 @@
         description: "Wubba Lubba Dub Dub",
         reblogIds: [123,3534],
         tagIds: [3,124,5],
-        attachments: []
+        attachments: [],
+        likes: [2,4,15]
       },
       2: {
         id: 2,
@@ -36,7 +39,8 @@
         description: "When Kevin dropped his chili",
         reblogIds: [4,34],
         tagIds: [1,2],
-        attachments: ["https://youtu.be/MP6FWizMJDQ"]
+        attachments: ["https://youtu.be/MP6FWizMJDQ"],
+        likes: [2,4,15]
       },
       3: {
         id: 3,
@@ -47,6 +51,7 @@
         reblogIds: [],
         tagIds: [],
         attachments: ["https://youtu.be/nyVOi3X53bk"]
+        likes: [2123,4123,1]
       },
       4: {
         id: 4,
@@ -56,7 +61,8 @@
         description: "Dwight Schrute",
         reblogIds: [101, 29],
         tagIds: [134, 8],
-        attachments: []
+        attachments: [],
+        likes: [15,4224,254]
       }
     },
     Follows: {
@@ -73,7 +79,7 @@
         followerId: 3,
       },
     },
-    Likes: {
+    Likes (keys are post_ids): {
       1: {
         userId: 1,
         postId: 2,
