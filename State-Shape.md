@@ -65,29 +65,14 @@
         likes: [15,4224,254]
       }
     },
-    Follows: {
-      1: {
-        userId: 1,
-        followerId: 2,
-      },
-      2: {
-        userId: 2,
-        followerId: 1,
-      },
-      3: {
-        userId: 1,
-        followerId: 3,
-      },
+    Follows (keys are user_ids): {
+      11: {},
+      1232: {},
+      123: {},
     },
     Likes (keys are post_ids): {
-      1: {
-        userId: 1,
-        postId: 2,
-      },
-      2: {
-        userId: 2,
-        postId: 3,
-      },
+      1: {},
+      2: {},
     },
     Reblogs: {
       1: {
