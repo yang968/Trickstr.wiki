@@ -7,20 +7,21 @@ Trickstr, a Tumblr clone, is a blogging social media website that allows users t
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating posts, following a user, likes)
 
-### 3. Posts (8/9/2018, 2 days)
-* Users can create posts if they're logged in
+### 3. Post Forms (8/9/2018, 2 days)
+* Users can create different type of posts
+
+### 4. Feed (8/11/2018, 2 days)
 * Users can view a list of posts
 * Users can edit their posts if logged in
 
-### 4. Follows & Likes (8/11/2018, 2 days)
+### 5. Likes (8/13/2018, 2 days)
 * Logged in users can like a post
-* Posts display a heart count that is summed with like's and reblog's count.
-* Users can follow a user and see their posts
+* Posts display a heart count that is summed with like's count.
+* Users see liked posts
 
-### 5. Reblog (8/13/2018, 2 day)
-* Users can reblog a different user's post
-
-### 6. User show page (blog) (8/15/2018, 2 day)
-* Users can see their own or other's blog page where it only shows a user's posts and reblogs
+### 6. Follows (8/15/2018, 2 day)
+* Users can follow a user
+* Users can unfollow a user
+* Users can see a list of followers
 
 ### 7. Production README (8/17/2018, 0.5 days)
