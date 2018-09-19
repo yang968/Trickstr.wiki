@@ -23,6 +23,7 @@
       1: {
         id: 1,
         userId: 1,
+        reblog_id: null,
         post_type: text,
         title: "Let's get schwifty!",
         description: "Wubba Lubba Dub Dub",
@@ -34,6 +35,7 @@
       2: {
         id: 2,
         userId: 2,
+        reblog_id: 1234,
         post_type: photo,
         title: "That time at the office",
         description: "When Kevin dropped his chili",
